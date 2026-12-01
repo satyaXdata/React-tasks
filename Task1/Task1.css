@@ -286,9 +286,7 @@ width: 300px;
     font-size: 20px;
 } 
 
-/* ==============================
-   GLOBAL STYLES
-================================ */
+
 
 
 @media (max-width: 900px) {
@@ -307,59 +305,5 @@ width: 300px;
     .main-con-img {
         width: 260px;
         height: 260px;
-    }
-}
-
-@media (max-width: 600px) {
-    .header {
-        padding: 15px 5%;
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-
-    .navbar {
-        gap: 15px;
-        order: 3;
-        width: 100%;
-        justify-content: center;
-    }
-
-    .main-con {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .main-con-img {
-        width: 230px;
-        height: 230px;
-    }
-
-    .search-con {
-        justify-content: center;
-    }
-
-    .food-main-con,
-    .food-main-con-2 {
-        width: 90%;
-    }
-
-    .food-main-con-main {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
-    }
-
-    .food-main-con-main-down {
-        grid-template-columns: 1fr;
-    }
-
-    .footer-page-main {
-        flex-direction: column;
-        text-align: center;
-        gap: 25px;
-    }
-
-    .footer-page-foot {
-        flex-direction: column;
-        text-align: center;
     }
 }
